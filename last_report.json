@@ -1,0 +1,510 @@
+{
+  "tool": "Long Tail Risk Desk",
+  "generated_at": "2026-12-11T19:39:32.726071+00:00",
+  "source": "CoinGecko API onchain trending pools, Solana network, saved response",
+  "attribution": "Data by CoinGecko API",
+  "tokens_checked": 19,
+  "reports": [
+    {
+      "symbol": "CATE",
+      "name": "CATE / SOL",
+      "mint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "solscan": "https://solscan.io/token/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "price_usd": 0.01940833902066884,
+      "liquidity_usd": 1225738.47,
+      "volume_24h_usd": 419830.04,
+      "volume_to_liquidity": 0.343,
+      "price_impact_pct": {
+        "100": 0.02,
+        "500": 0.08,
+        "1000": 0.16
+      },
+      "safe_max_usd": 12257.38,
+      "risk_score": 0,
+      "verdict": "OK to check",
+      "reasons": [
+        "Liquidity $1,225,738 is deep for a long tail pool.",
+        "Volume is 0.34x liquidity in 24h. A normal pace.",
+        "Liquidity backs 6.6% of FDV. Reasonable.",
+        "Pool is 138 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.02%, $500 costs about 0.08%, $1000 costs about 0.16%.",
+        "Safe size cap at 1% of liquidity: about $12,257. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "SI",
+      "name": "SI / NVDAx",
+      "mint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "solscan": "https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "price_usd": 0.015488682719501283,
+      "liquidity_usd": 473131.33,
+      "volume_24h_usd": 347871.48,
+      "volume_to_liquidity": 0.735,
+      "price_impact_pct": {
+        "100": 0.04,
+        "500": 0.21,
+        "1000": 0.42
+      },
+      "safe_max_usd": 4731.31,
+      "risk_score": 8,
+      "verdict": "OK to check",
+      "reasons": [
+        "Liquidity $473,131 is deep for a long tail pool.",
+        "Volume is 0.74x liquidity in 24h. A normal pace.",
+        "Liquidity backs 3.1% of FDV. Light backing.",
+        "Pool is 81 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.04%, $500 costs about 0.21%, $1000 costs about 0.42%.",
+        "Safe size cap at 1% of liquidity: about $4,731. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "CLAUDIA",
+      "name": "CLAUDIA / SOL",
+      "mint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "solscan": "https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "price_usd": 0.010685105779707497,
+      "liquidity_usd": 469215.72,
+      "volume_24h_usd": 735006.09,
+      "volume_to_liquidity": 1.566,
+      "price_impact_pct": {
+        "100": 0.04,
+        "500": 0.21,
+        "1000": 0.42
+      },
+      "safe_max_usd": 4692.16,
+      "risk_score": 8,
+      "verdict": "OK to check",
+      "reasons": [
+        "Liquidity $469,216 is deep for a long tail pool.",
+        "Volume is 1.57x liquidity in 24h. A normal pace.",
+        "Liquidity backs 4.6% of FDV. Light backing.",
+        "Pool is 66 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.04%, $500 costs about 0.21%, $1000 costs about 0.42%.",
+        "Safe size cap at 1% of liquidity: about $4,692. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "STONK",
+      "name": "STONK / SOL",
+      "mint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "solscan": "https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "price_usd": 0.050745334431973294,
+      "liquidity_usd": 910811.49,
+      "volume_24h_usd": 1218493.61,
+      "volume_to_liquidity": 1.338,
+      "price_impact_pct": {
+        "100": 0.02,
+        "500": 0.11,
+        "1000": 0.22
+      },
+      "safe_max_usd": 9108.11,
+      "risk_score": 8,
+      "verdict": "OK to check",
+      "reasons": [
+        "Liquidity $910,811 is deep for a long tail pool.",
+        "Volume is 1.34x liquidity in 24h. A normal pace.",
+        "Liquidity backs 2.4% of FDV. Light backing.",
+        "Pool is 129 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.02%, $500 costs about 0.11%, $1000 costs about 0.22%.",
+        "Safe size cap at 1% of liquidity: about $9,108. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "mihao",
+      "name": "mihao / SOL",
+      "mint": "4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "solscan": "https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump",
+      "price_usd": 0.0028580241203580345,
+      "liquidity_usd": 200169.95,
+      "volume_24h_usd": 243529.9,
+      "volume_to_liquidity": 1.217,
+      "price_impact_pct": {
+        "100": 0.1,
+        "500": 0.5,
+        "1000": 0.99
+      },
+      "safe_max_usd": 2001.7,
+      "risk_score": 10,
+      "verdict": "OK to check",
+      "reasons": [
+        "Liquidity $200,170 is workable, but exits still move price.",
+        "Volume is 1.22x liquidity in 24h. A normal pace.",
+        "Liquidity backs 7.4% of FDV. Reasonable.",
+        "Pool is 47 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.10%, $500 costs about 0.50%, $1000 costs about 0.99%.",
+        "Safe size cap at 1% of liquidity: about $2,002. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "Punch",
+      "name": "Punch / SOL",
+      "mint": "NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "solscan": "https://solscan.io/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump",
+      "price_usd": 0.0032875233338469033,
+      "liquidity_usd": 384844.42,
+      "volume_24h_usd": 13232282.85,
+      "volume_to_liquidity": 34.383,
+      "price_impact_pct": {
+        "100": 0.05,
+        "500": 0.26,
+        "1000": 0.52
+      },
+      "safe_max_usd": 3848.44,
+      "risk_score": 30,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $384,844 is deep for a long tail pool.",
+        "Volume is 34.4x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 11.7% of FDV. Reasonable.",
+        "Pool is 309 days old. It has survived.",
+        "Price moved +688% in 24h. Entries here chase.",
+        "Estimated price impact: $100 costs about 0.05%, $500 costs about 0.26%, $1000 costs about 0.52%.",
+        "Safe size cap at 1% of liquidity: about $3,848. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "ETCHY",
+      "name": "ETCHY / SOL",
+      "mint": "GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "solscan": "https://solscan.io/token/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH",
+      "price_usd": 0.005652772575434821,
+      "liquidity_usd": 194239.5,
+      "volume_24h_usd": 916577.91,
+      "volume_to_liquidity": 4.719,
+      "price_impact_pct": {
+        "100": 0.1,
+        "500": 0.51,
+        "1000": 1.02
+      },
+      "safe_max_usd": 1942.4,
+      "risk_score": 30,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $194,240 is workable, but exits still move price.",
+        "Volume is 4.7x liquidity in 24h. Busy and jumpy.",
+        "Liquidity backs 3.9% of FDV. Light backing.",
+        "Pool is 21 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.10%, $500 costs about 0.51%, $1000 costs about 1.02%.",
+        "Safe size cap at 1% of liquidity: about $1,942. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "PENGUIN",
+      "name": "PENGUIN / SOL",
+      "mint": "8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+      "solscan": "https://solscan.io/token/8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump",
+      "price_usd": 0.0007154208793512773,
+      "liquidity_usd": 143177.03,
+      "volume_24h_usd": 452529.61,
+      "volume_to_liquidity": 3.161,
+      "price_impact_pct": {
+        "100": 0.14,
+        "500": 0.69,
+        "1000": 1.38
+      },
+      "safe_max_usd": 1431.77,
+      "risk_score": 32,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $143,177 is workable, but exits still move price.",
+        "Volume is 3.2x liquidity in 24h. Busy and jumpy.",
+        "Liquidity backs 20.0% of FDV. Reasonable.",
+        "Pool is 329 days old. It has survived.",
+        "Price moved +164% in 24h. Entries here chase.",
+        "Estimated price impact: $100 costs about 0.14%, $500 costs about 0.69%, $1000 costs about 1.38%.",
+        "Safe size cap at 1% of liquidity: about $1,432. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "CoT",
+      "name": "CoT / SOL",
+      "mint": "5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+      "solscan": "https://solscan.io/token/5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW",
+      "price_usd": 0.0039862628479959425,
+      "liquidity_usd": 118198.2,
+      "volume_24h_usd": 4212.11,
+      "volume_to_liquidity": 0.036,
+      "price_impact_pct": {
+        "100": 0.17,
+        "500": 0.84,
+        "1000": 1.66
+      },
+      "safe_max_usd": 1181.98,
+      "risk_score": 33,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $118,198 is workable, but exits still move price.",
+        "Volume is only 0.04x liquidity in 24h. Quiet pool, hard exit.",
+        "Liquidity backs 3.0% of FDV. Light backing.",
+        "Pool is 21 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.17%, $500 costs about 0.84%, $1000 costs about 1.66%.",
+        "Safe size cap at 1% of liquidity: about $1,182. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "FUNNY",
+      "name": "FUNNY / SOL",
+      "mint": "GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "solscan": "https://solscan.io/token/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump",
+      "price_usd": 0.0005237442936393352,
+      "liquidity_usd": 46174.45,
+      "volume_24h_usd": 90186.59,
+      "volume_to_liquidity": 1.953,
+      "price_impact_pct": {
+        "100": 0.43,
+        "500": 2.12,
+        "1000": 4.15
+      },
+      "safe_max_usd": 461.74,
+      "risk_score": 35,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $46,174 is very thin. Even $500 is a big share.",
+        "Volume is 1.95x liquidity in 24h. A normal pace.",
+        "Liquidity backs 9.0% of FDV. Reasonable.",
+        "Pool is 10 days old. It has survived.",
+        "Estimated price impact: $100 costs about 0.43%, $500 costs about 2.12%, $1000 costs about 4.15%.",
+        "Safe size cap at 1% of liquidity: about $462. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "QEPE",
+      "name": "QEPE / WBTC",
+      "mint": "A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "solscan": "https://solscan.io/token/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL",
+      "price_usd": 0.00033104167761960357,
+      "liquidity_usd": 58581.64,
+      "volume_24h_usd": 1172628.5,
+      "volume_to_liquidity": 20.017,
+      "price_impact_pct": {
+        "100": 0.34,
+        "500": 1.68,
+        "1000": 3.3
+      },
+      "safe_max_usd": 585.82,
+      "risk_score": 48,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $58,582 is thin. Keep size small.",
+        "Volume is 20.0x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 18.6% of FDV. Reasonable.",
+        "Pool is 44h old. Still young.",
+        "Estimated price impact: $100 costs about 0.34%, $500 costs about 1.68%, $1000 costs about 3.30%.",
+        "Safe size cap at 1% of liquidity: about $586. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "TWO",
+      "name": "TWO / SOL",
+      "mint": "7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "solscan": "https://solscan.io/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump",
+      "price_usd": 0.0012255288661714198,
+      "liquidity_usd": 88309.17,
+      "volume_24h_usd": 1836512.44,
+      "volume_to_liquidity": 20.796,
+      "price_impact_pct": {
+        "100": 0.23,
+        "500": 1.12,
+        "1000": 2.21
+      },
+      "safe_max_usd": 883.09,
+      "risk_score": 48,
+      "verdict": "Careful",
+      "reasons": [
+        "Liquidity $88,309 is thin. Keep size small.",
+        "Volume is 20.8x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 7.5% of FDV. Reasonable.",
+        "Pool is 55h old. Still young.",
+        "Estimated price impact: $100 costs about 0.23%, $500 costs about 1.12%, $1000 costs about 2.21%.",
+        "Safe size cap at 1% of liquidity: about $883. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "LDR",
+      "name": "LDR / SOL",
+      "mint": "63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "solscan": "https://solscan.io/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump",
+      "price_usd": 0.00011858661040305775,
+      "liquidity_usd": 23279.35,
+      "volume_24h_usd": 147943.62,
+      "volume_to_liquidity": 6.355,
+      "price_impact_pct": {
+        "100": 0.85,
+        "500": 4.12,
+        "1000": 7.91
+      },
+      "safe_max_usd": 232.79,
+      "risk_score": 63,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $23,279 is very thin. Even $500 is a big share.",
+        "Volume is 6.4x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 20.7% of FDV. Reasonable.",
+        "Pool is 62h old. Still young.",
+        "Estimated price impact: $100 costs about 0.85%, $500 costs about 4.12%, $1000 costs about 7.91%.",
+        "Safe size cap at 1% of liquidity: about $233. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "Poppy",
+      "name": "Poppy / SOL",
+      "mint": "6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "solscan": "https://solscan.io/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8",
+      "price_usd": 0.0003688413805083727,
+      "liquidity_usd": 48319.74,
+      "volume_24h_usd": 1107842.06,
+      "volume_to_liquidity": 22.927,
+      "price_impact_pct": {
+        "100": 0.41,
+        "500": 2.03,
+        "1000": 3.97
+      },
+      "safe_max_usd": 483.2,
+      "risk_score": 65,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $48,320 is very thin. Even $500 is a big share.",
+        "Volume is 22.9x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 13.6% of FDV. Reasonable.",
+        "Pool is 4 days old. It has survived.",
+        "Price moved +178% in 24h. Entries here chase.",
+        "Estimated price impact: $100 costs about 0.41%, $500 costs about 2.03%, $1000 costs about 3.97%.",
+        "Safe size cap at 1% of liquidity: about $483. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "bob",
+      "name": "bob / SOL",
+      "mint": "A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "solscan": "https://solscan.io/token/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD",
+      "price_usd": 0.0001034463531475639,
+      "liquidity_usd": 23238.31,
+      "volume_24h_usd": 1020705.81,
+      "volume_to_liquidity": 43.923,
+      "price_impact_pct": {
+        "100": 0.85,
+        "500": 4.13,
+        "1000": 7.92
+      },
+      "safe_max_usd": 232.38,
+      "risk_score": 68,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $23,238 is very thin. Even $500 is a big share.",
+        "Volume is 43.9x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 23.2% of FDV. Reasonable.",
+        "Pool is 27h old. Still young.",
+        "Price moved -55% in 24h. Volatile day.",
+        "Estimated price impact: $100 costs about 0.85%, $500 costs about 4.13%, $1000 costs about 7.92%.",
+        "Safe size cap at 1% of liquidity: about $232. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "MOONCAT",
+      "name": "MOONCAT / WBTC",
+      "mint": "HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "solscan": "https://solscan.io/token/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH",
+      "price_usd": 0.0002510100778554797,
+      "liquidity_usd": 49698.36,
+      "volume_24h_usd": 4775703.56,
+      "volume_to_liquidity": 96.094,
+      "price_impact_pct": {
+        "100": 0.4,
+        "500": 1.97,
+        "1000": 3.87
+      },
+      "safe_max_usd": 496.98,
+      "risk_score": 80,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $49,698 is very thin. Even $500 is a big share.",
+        "Volume is 96.1x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 20.1% of FDV. Reasonable.",
+        "Pool is 19h old. New pools are fragile.",
+        "Price moved +479% in 24h. Entries here chase.",
+        "Estimated price impact: $100 costs about 0.40%, $500 costs about 1.97%, $1000 costs about 3.87%.",
+        "Safe size cap at 1% of liquidity: about $497. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "BITPE",
+      "name": "BITPE / SOL",
+      "mint": "4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "solscan": "https://solscan.io/token/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump",
+      "price_usd": 8.740111763817138e-05,
+      "liquidity_usd": 19843.55,
+      "volume_24h_usd": 2364547.96,
+      "volume_to_liquidity": 119.16,
+      "price_impact_pct": {
+        "100": 1.0,
+        "500": 4.8,
+        "1000": 9.16
+      },
+      "safe_max_usd": 198.44,
+      "risk_score": 83,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $19,844 is dangerously thin. One seller can drain it.",
+        "Volume is 119.2x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 22.7% of FDV. Reasonable.",
+        "Pool is 26h old. Still young.",
+        "Price moved -87% in 24h. Volatile day.",
+        "Estimated price impact: $100 costs about 1.00%, $500 costs about 4.80%, $1000 costs about 9.16%.",
+        "Safe size cap at 1% of liquidity: about $198. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "PUNCH",
+      "name": "PUNCH / STONK",
+      "mint": "9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+      "solscan": "https://solscan.io/token/9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc",
+      "price_usd": 8.127825222863106e-05,
+      "liquidity_usd": 19252.48,
+      "volume_24h_usd": 724807.58,
+      "volume_to_liquidity": 37.647,
+      "price_impact_pct": {
+        "100": 1.03,
+        "500": 4.94,
+        "1000": 9.41
+      },
+      "safe_max_usd": 192.52,
+      "risk_score": 85,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $19,252 is dangerously thin. One seller can drain it.",
+        "Volume is 37.6x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 23.7% of FDV. Reasonable.",
+        "Pool is 11h old. New pools are fragile.",
+        "Estimated price impact: $100 costs about 1.03%, $500 costs about 4.94%, $1000 costs about 9.41%.",
+        "Safe size cap at 1% of liquidity: about $193. Above that, your own order becomes the market."
+      ]
+    },
+    {
+      "symbol": "\u30d1\u30f3\u30c1",
+      "name": "\u30d1\u30f3\u30c1 / SOL",
+      "mint": "7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+      "solscan": "https://solscan.io/token/7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump",
+      "price_usd": 5.295389816185002e-05,
+      "liquidity_usd": 16545.37,
+      "volume_24h_usd": 2427540.63,
+      "volume_to_liquidity": 146.72,
+      "price_impact_pct": {
+        "100": 1.19,
+        "500": 5.7,
+        "1000": 10.78
+      },
+      "safe_max_usd": 165.45,
+      "risk_score": 95,
+      "verdict": "Avoid",
+      "reasons": [
+        "Liquidity $16,545 is dangerously thin. One seller can drain it.",
+        "Volume is 146.7x liquidity in 24h. That is churn, not depth.",
+        "Liquidity backs 31.2% of FDV. Reasonable.",
+        "Pool is 11h old. New pools are fragile.",
+        "Price moved +126% in 24h. Entries here chase.",
+        "Estimated price impact: $100 costs about 1.19%, $500 costs about 5.70%, $1000 costs about 10.78%.",
+        "Safe size cap at 1% of liquidity: about $165. Above that, your own order becomes the market."
+      ]
+    }
+  ]
+}

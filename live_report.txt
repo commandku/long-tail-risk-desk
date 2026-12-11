@@ -1,0 +1,221 @@
+Long Tail Risk Desk, pre-trade risk check for Solana long tail tokens
+Source: CoinGecko API onchain trending pools, Solana network, saved response
+Tokens checked: 19   Data by CoinGecko API
+
+[OK to check] CATE  risk 0/100
+  liquidity $1,225,738  volume 24h $419,830  vol/liq 0.34x
+  price impact est: $100 0.02%  $500 0.08%  $1000 0.16%   safe cap $12,257
+  - Liquidity $1,225,738 is deep for a long tail pool.
+  - Volume is 0.34x liquidity in 24h. A normal pace.
+  - Liquidity backs 6.6% of FDV. Reasonable.
+  - Pool is 138 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.02%, $500 costs about 0.08%, $1000 costs about 0.16%.
+  - Safe size cap at 1% of liquidity: about $12,257. Above that, your own order becomes the market.
+  https://solscan.io/token/Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump
+
+[OK to check] SI  risk 8/100
+  liquidity $473,131  volume 24h $347,871  vol/liq 0.73x
+  price impact est: $100 0.04%  $500 0.21%  $1000 0.42%   safe cap $4,731
+  - Liquidity $473,131 is deep for a long tail pool.
+  - Volume is 0.74x liquidity in 24h. A normal pace.
+  - Liquidity backs 3.1% of FDV. Light backing.
+  - Pool is 81 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.04%, $500 costs about 0.21%, $1000 costs about 0.42%.
+  - Safe size cap at 1% of liquidity: about $4,731. Above that, your own order becomes the market.
+  https://solscan.io/token/DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP
+
+[OK to check] CLAUDIA  risk 8/100
+  liquidity $469,216  volume 24h $735,006  vol/liq 1.57x
+  price impact est: $100 0.04%  $500 0.21%  $1000 0.42%   safe cap $4,692
+  - Liquidity $469,216 is deep for a long tail pool.
+  - Volume is 1.57x liquidity in 24h. A normal pace.
+  - Liquidity backs 4.6% of FDV. Light backing.
+  - Pool is 66 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.04%, $500 costs about 0.21%, $1000 costs about 0.42%.
+  - Safe size cap at 1% of liquidity: about $4,692. Above that, your own order becomes the market.
+  https://solscan.io/token/2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM
+
+[OK to check] STONK  risk 8/100
+  liquidity $910,811  volume 24h $1,218,494  vol/liq 1.34x
+  price impact est: $100 0.02%  $500 0.11%  $1000 0.22%   safe cap $9,108
+  - Liquidity $910,811 is deep for a long tail pool.
+  - Volume is 1.34x liquidity in 24h. A normal pace.
+  - Liquidity backs 2.4% of FDV. Light backing.
+  - Pool is 129 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.02%, $500 costs about 0.11%, $1000 costs about 0.22%.
+  - Safe size cap at 1% of liquidity: about $9,108. Above that, your own order becomes the market.
+  https://solscan.io/token/6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx
+
+[OK to check] mihao  risk 10/100
+  liquidity $200,170  volume 24h $243,530  vol/liq 1.22x
+  price impact est: $100 0.10%  $500 0.50%  $1000 0.99%   safe cap $2,002
+  - Liquidity $200,170 is workable, but exits still move price.
+  - Volume is 1.22x liquidity in 24h. A normal pace.
+  - Liquidity backs 7.4% of FDV. Reasonable.
+  - Pool is 47 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.10%, $500 costs about 0.50%, $1000 costs about 0.99%.
+  - Safe size cap at 1% of liquidity: about $2,002. Above that, your own order becomes the market.
+  https://solscan.io/token/4CxjZyMNoF1p6eXHXHv1TWpS2X47CuUmLwtGe18spump
+
+[Careful] Punch  risk 30/100
+  liquidity $384,844  volume 24h $13,232,283  vol/liq 34.38x
+  price impact est: $100 0.05%  $500 0.26%  $1000 0.52%   safe cap $3,848
+  - Liquidity $384,844 is deep for a long tail pool.
+  - Volume is 34.4x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 11.7% of FDV. Reasonable.
+  - Pool is 309 days old. It has survived.
+  - Price moved +688% in 24h. Entries here chase.
+  - Estimated price impact: $100 costs about 0.05%, $500 costs about 0.26%, $1000 costs about 0.52%.
+  - Safe size cap at 1% of liquidity: about $3,848. Above that, your own order becomes the market.
+  https://solscan.io/token/NV2RYH954cTJ3ckFUpvfqaQXU4ARqqDH3562nFSpump
+
+[Careful] ETCHY  risk 30/100
+  liquidity $194,240  volume 24h $916,578  vol/liq 4.72x
+  price impact est: $100 0.10%  $500 0.51%  $1000 1.02%   safe cap $1,942
+  - Liquidity $194,240 is workable, but exits still move price.
+  - Volume is 4.7x liquidity in 24h. Busy and jumpy.
+  - Liquidity backs 3.9% of FDV. Light backing.
+  - Pool is 21 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.10%, $500 costs about 0.51%, $1000 costs about 1.02%.
+  - Safe size cap at 1% of liquidity: about $1,942. Above that, your own order becomes the market.
+  https://solscan.io/token/GM8EysYT8NRSsoULdeYShbRsUdhoUoiB9EN4eW3YETCH
+
+[Careful] PENGUIN  risk 32/100
+  liquidity $143,177  volume 24h $452,530  vol/liq 3.16x
+  price impact est: $100 0.14%  $500 0.69%  $1000 1.38%   safe cap $1,432
+  - Liquidity $143,177 is workable, but exits still move price.
+  - Volume is 3.2x liquidity in 24h. Busy and jumpy.
+  - Liquidity backs 20.0% of FDV. Reasonable.
+  - Pool is 329 days old. It has survived.
+  - Price moved +164% in 24h. Entries here chase.
+  - Estimated price impact: $100 costs about 0.14%, $500 costs about 0.69%, $1000 costs about 1.38%.
+  - Safe size cap at 1% of liquidity: about $1,432. Above that, your own order becomes the market.
+  https://solscan.io/token/8Jx8AAHj86wbQgUTjGuj6GTTL5Ps3cqxKRTvpaJApump
+
+[Careful] CoT  risk 33/100
+  liquidity $118,198  volume 24h $4,212  vol/liq 0.04x
+  price impact est: $100 0.17%  $500 0.84%  $1000 1.66%   safe cap $1,182
+  - Liquidity $118,198 is workable, but exits still move price.
+  - Volume is only 0.04x liquidity in 24h. Quiet pool, hard exit.
+  - Liquidity backs 3.0% of FDV. Light backing.
+  - Pool is 21 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.17%, $500 costs about 0.84%, $1000 costs about 1.66%.
+  - Safe size cap at 1% of liquidity: about $1,182. Above that, your own order becomes the market.
+  https://solscan.io/token/5kqi4kDq56H9UfHq14jXtmy189zpyxaYdXCQ4qHvDtHW
+
+[Careful] FUNNY  risk 35/100
+  liquidity $46,174  volume 24h $90,187  vol/liq 1.95x
+  price impact est: $100 0.43%  $500 2.12%  $1000 4.15%   safe cap $462
+  - Liquidity $46,174 is very thin. Even $500 is a big share.
+  - Volume is 1.95x liquidity in 24h. A normal pace.
+  - Liquidity backs 9.0% of FDV. Reasonable.
+  - Pool is 10 days old. It has survived.
+  - Estimated price impact: $100 costs about 0.43%, $500 costs about 2.12%, $1000 costs about 4.15%.
+  - Safe size cap at 1% of liquidity: about $462. Above that, your own order becomes the market.
+  https://solscan.io/token/GVzhPxhxLNBvV7jQJBBa5RvzGexxm6PxcE2NGohLpump
+
+[Careful] QEPE  risk 48/100
+  liquidity $58,582  volume 24h $1,172,628  vol/liq 20.02x
+  price impact est: $100 0.34%  $500 1.68%  $1000 3.30%   safe cap $586
+  - Liquidity $58,582 is thin. Keep size small.
+  - Volume is 20.0x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 18.6% of FDV. Reasonable.
+  - Pool is 44h old. Still young.
+  - Estimated price impact: $100 costs about 0.34%, $500 costs about 1.68%, $1000 costs about 3.30%.
+  - Safe size cap at 1% of liquidity: about $586. Above that, your own order becomes the market.
+  https://solscan.io/token/A5uLjxNRJEJeR7gUGYGJJePXkFC6Wijq7neJnh3s5AaL
+
+[Careful] TWO  risk 48/100
+  liquidity $88,309  volume 24h $1,836,512  vol/liq 20.80x
+  price impact est: $100 0.23%  $500 1.12%  $1000 2.21%   safe cap $883
+  - Liquidity $88,309 is thin. Keep size small.
+  - Volume is 20.8x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 7.5% of FDV. Reasonable.
+  - Pool is 55h old. Still young.
+  - Estimated price impact: $100 costs about 0.23%, $500 costs about 1.12%, $1000 costs about 2.21%.
+  - Safe size cap at 1% of liquidity: about $883. Above that, your own order becomes the market.
+  https://solscan.io/token/7jHGjfwer6d7eMjvPuHJdxpRxsQk7TDZ7BxVyHEFpump
+
+[Avoid] LDR  risk 63/100
+  liquidity $23,279  volume 24h $147,944  vol/liq 6.36x
+  price impact est: $100 0.85%  $500 4.12%  $1000 7.91%   safe cap $233
+  - Liquidity $23,279 is very thin. Even $500 is a big share.
+  - Volume is 6.4x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 20.7% of FDV. Reasonable.
+  - Pool is 62h old. Still young.
+  - Estimated price impact: $100 costs about 0.85%, $500 costs about 4.12%, $1000 costs about 7.91%.
+  - Safe size cap at 1% of liquidity: about $233. Above that, your own order becomes the market.
+  https://solscan.io/token/63SErNtBMa4oM2P2QFFu62YTzuNQCtxwBufH5rLHpump
+
+[Avoid] Poppy  risk 65/100
+  liquidity $48,320  volume 24h $1,107,842  vol/liq 22.93x
+  price impact est: $100 0.41%  $500 2.03%  $1000 3.97%   safe cap $483
+  - Liquidity $48,320 is very thin. Even $500 is a big share.
+  - Volume is 22.9x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 13.6% of FDV. Reasonable.
+  - Pool is 4 days old. It has survived.
+  - Price moved +178% in 24h. Entries here chase.
+  - Estimated price impact: $100 costs about 0.41%, $500 costs about 2.03%, $1000 costs about 3.97%.
+  - Safe size cap at 1% of liquidity: about $483. Above that, your own order becomes the market.
+  https://solscan.io/token/6SjiDj8z9BrMdUCiYAYbJ4pqGM2ofpgWpKd8fuTG1qu8
+
+[Avoid] bob  risk 68/100
+  liquidity $23,238  volume 24h $1,020,706  vol/liq 43.92x
+  price impact est: $100 0.85%  $500 4.13%  $1000 7.92%   safe cap $232
+  - Liquidity $23,238 is very thin. Even $500 is a big share.
+  - Volume is 43.9x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 23.2% of FDV. Reasonable.
+  - Pool is 27h old. Still young.
+  - Price moved -55% in 24h. Volatile day.
+  - Estimated price impact: $100 costs about 0.85%, $500 costs about 4.13%, $1000 costs about 7.92%.
+  - Safe size cap at 1% of liquidity: about $232. Above that, your own order becomes the market.
+  https://solscan.io/token/A3H3i6NApqJhuW17dXV6jdfKcJPmrRdz9dyAufWBXqnD
+
+[Avoid] MOONCAT  risk 80/100
+  liquidity $49,698  volume 24h $4,775,704  vol/liq 96.09x
+  price impact est: $100 0.40%  $500 1.97%  $1000 3.87%   safe cap $497
+  - Liquidity $49,698 is very thin. Even $500 is a big share.
+  - Volume is 96.1x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 20.1% of FDV. Reasonable.
+  - Pool is 19h old. New pools are fragile.
+  - Price moved +479% in 24h. Entries here chase.
+  - Estimated price impact: $100 costs about 0.40%, $500 costs about 1.97%, $1000 costs about 3.87%.
+  - Safe size cap at 1% of liquidity: about $497. Above that, your own order becomes the market.
+  https://solscan.io/token/HrXVHg2C2ckdaKtVL9N1Ls8BjTi5v9gkV4XhXErcETCH
+
+[Avoid] BITPE  risk 83/100
+  liquidity $19,844  volume 24h $2,364,548  vol/liq 119.16x
+  price impact est: $100 1.00%  $500 4.80%  $1000 9.16%   safe cap $198
+  - Liquidity $19,844 is dangerously thin. One seller can drain it.
+  - Volume is 119.2x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 22.7% of FDV. Reasonable.
+  - Pool is 26h old. Still young.
+  - Price moved -87% in 24h. Volatile day.
+  - Estimated price impact: $100 costs about 1.00%, $500 costs about 4.80%, $1000 costs about 9.16%.
+  - Safe size cap at 1% of liquidity: about $198. Above that, your own order becomes the market.
+  https://solscan.io/token/4y9vKsAbgB4nZNQ8s2QxWm5BVN4hPexvhAFK56UPpump
+
+[Avoid] PUNCH  risk 85/100
+  liquidity $19,252  volume 24h $724,808  vol/liq 37.65x
+  price impact est: $100 1.03%  $500 4.94%  $1000 9.41%   safe cap $193
+  - Liquidity $19,252 is dangerously thin. One seller can drain it.
+  - Volume is 37.6x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 23.7% of FDV. Reasonable.
+  - Pool is 11h old. New pools are fragile.
+  - Estimated price impact: $100 costs about 1.03%, $500 costs about 4.94%, $1000 costs about 9.41%.
+  - Safe size cap at 1% of liquidity: about $193. Above that, your own order becomes the market.
+  https://solscan.io/token/9PjVeywZNMR8prDYZy29eDxeQdEcsP52dwXyKi6LEZMc
+
+[Avoid] パンチ  risk 95/100
+  liquidity $16,545  volume 24h $2,427,541  vol/liq 146.72x
+  price impact est: $100 1.19%  $500 5.70%  $1000 10.78%   safe cap $165
+  - Liquidity $16,545 is dangerously thin. One seller can drain it.
+  - Volume is 146.7x liquidity in 24h. That is churn, not depth.
+  - Liquidity backs 31.2% of FDV. Reasonable.
+  - Pool is 11h old. New pools are fragile.
+  - Price moved +126% in 24h. Entries here chase.
+  - Estimated price impact: $100 costs about 1.19%, $500 costs about 5.70%, $1000 costs about 10.78%.
+  - Safe size cap at 1% of liquidity: about $165. Above that, your own order becomes the market.
+  https://solscan.io/token/7gMi7ypUFGjyEcydydprhKpMoP89xHxbQGMcoZfapump
+
+Report written to last_report.json. Read only, no trades placed.
