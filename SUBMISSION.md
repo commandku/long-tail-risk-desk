@@ -18,8 +18,8 @@ signing, no real trades. Every token links to Solscan for mint
 verification. This is a separate project from our AI Agents entry Long
 Tail Scout: Scout selects candidates, Risk Desk sizes positions.
 
-Demo link: repo link
-Video link: to add
+Demo link: https://github.com/commandku/long-tail-risk-desk
+Video link: https://x.com/0xGracetyn/status/2131475990224543792
 X team: @0xGracetyn
 
 Role of CoinGecko API: core data source, onchain trending pools on Solana

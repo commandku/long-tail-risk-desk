@@ -1,5 +1,7 @@
 # Long Tail Risk Desk
 
+Demo video: https://x.com/0xGracetyn/status/2131475990224543792
+
 A pre-trade risk checker for long tail Solana tokens, built for the Long
 Tail hackathon Trading and Financial Markets track.
 
